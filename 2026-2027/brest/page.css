@@ -685,3 +685,9 @@ img{
 
 }
 
+
+/* Accès discret aux résultats de l'Open de Brest. */
+.live-results{border-top:1px solid #dfe6f0;margin-top:16px;padding-top:16px}
+.live-results-link{display:inline-flex;align-items:center;gap:7px;max-width:100%;padding:10px 14px;border:1px solid #233b78;border-radius:5px;color:#192b60;background:#f4f7fc;text-decoration:none;font-size:12px;font-weight:800;line-height:1.35}
+.live-results-link:hover,.live-results-link:focus-visible{background:#e8eef9;border-color:#ed2134}
+.live-results p{margin:8px 0 0!important;color:#61718b;font-size:11px!important;line-height:1.5!important}
